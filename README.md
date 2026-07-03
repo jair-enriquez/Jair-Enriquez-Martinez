@@ -1,4 +1,3 @@
-# Jair-Enriquez-Martinez
 # Hola, soy Jair Pedro Enríquez Martínez 👋
 
 🎓 Estudiante del X ciclo de Ingeniería de Sistemas  
