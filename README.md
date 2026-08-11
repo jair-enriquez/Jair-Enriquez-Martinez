@@ -1,13 +1,13 @@
 # Hola, soy Jair Pedro Enríquez Martínez 👋
 
-🎓 Estudiante del X ciclo de Ingeniería de Sistemas  
+🎓 Egresado de Ingeniería de Sistemas  
 🔐 Interés profesional en Ciberseguridad, Redes e Infraestructura TI  
 🌐 Formación en Cisco CCNA, Cybersecurity, Python e ITIL 4  
 📍 Chiclayo, Perú  
 
 ## Sobre mí
 
-Soy estudiante de Ingeniería de Sistemas con formación en redes, ciberseguridad, administración de sistemas y gestión de servicios TI. Cuento con certificaciones de Cisco Networking Academy en CCNA, Junior Cybersecurity Analyst, Cyber Threat Management y Python Essentials 2.
+Soy egresado de Ingeniería de Sistemas con formación en redes, ciberseguridad, administración de sistemas y gestión de servicios TI. Cuento con certificaciones de Cisco Networking Academy en CCNA, Junior Cybersecurity Analyst, Cyber Threat Management y Python Essentials 2.
 
 Actualmente desarrollo una tesis titulada **“Implementación de un modelo en ITIL 4 con indicadores de desempeño en la gestión de incidencias TI en una municipalidad”**, enfocada en mejorar la gestión de incidencias, tiempos de atención, cumplimiento de SLA e indicadores de desempeño en servicios de TI.
 
@@ -70,5 +70,5 @@ Repositorio orientado a prácticas de redes, configuración básica, direccionam
 
 ## Contacto
 
-- LinkedIn: https://www.linkedin.com/in/tu-url-personalizada
+- LinkedIn: https://www.linkedin.com/in/jair-enriquez
 - GitHub: https://github.com/jair-enriquez
